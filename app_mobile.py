@@ -125,3 +125,4 @@ if catalogo:
                             cell.hyperlink = cell.value
                             cell.font = Font(color="0000FF", underline="single")
                 st.download_button("📥 Descargar Excel", output.getvalue(), f"Analisis_{modelo_sel}.xlsx")
+
